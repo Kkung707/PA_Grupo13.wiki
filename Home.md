@@ -7,4 +7,5 @@ O projeto procura implementar um sistema de gestão digital para otimizar proces
 - [1. Contextualização](./1.-Contextualização)
 - [2. Requisitos Funcionais e Requisitos Não Funcionais](./2.-Requisitos-Funcionais-e-Requisitos-Não-Funcionais)
 - [3. Processo de Negócio - BPMN](./3.-Processo-de-negócio---BPMN)
-- [4. Dossier de Organização de Grupo](./4.-Dossier-de-organização-de-Grupo
+- [4. Dossier de Organização de Grupo](./4.-Dossier-de-organização-de-Grupo)
+
