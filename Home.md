@@ -2,7 +2,7 @@ A Loja Social de São Lázaro, apoia famílias em situação de vulnerabilidade 
 
 O projeto procura implementar um sistema de gestão digital para otimizar processos, como o registo de visitas, check-ins e a organização de turnos de voluntários. A solução será desenvolvida em Kotlin, com Firebase como base de dados, simplificando o trabalho voluntário e melhorando a eficiência da loja.
 
-## Navegação
+Informação sobre o Projeto:
 
 - [1. Contextualização](./1.-Contextualização)
 - [2. Requisitos Funcionais e Requisitos Não Funcionais](./2.-Requisitos-Funcionais-e-Requisitos-Não-Funcionais)
