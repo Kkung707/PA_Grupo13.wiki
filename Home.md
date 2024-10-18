@@ -4,7 +4,15 @@ O projeto procura implementar um sistema de gestão digital para otimizar proces
 
 ## Navegação
 
-- [1. Contextualização](./1.-Contextualização)
-- [2. Requisitos Funcionais e Requisitos Não Funcionais](./2.-Requisitos-Funcionais-e-Requisitos-Não-Funcionais)
-- [3. Processo de Negócio - BPMN](./3.-Processo-de-negócio---BPMN)
-- [4. Dossier de Organização de Grupo](./4.-Dossier-de-organização-de-Grupo)
+<p>
+  <a href="./1.-Contextualização" style="background-color:#4CAF50;color:white;padding:10px 20px;text-decoration:none;border-radius:5px;">Contextualização</a>
+</p>
+<p>
+  <a href="./2.-Requisitos-Funcionais-e-Requisitos-Não-Funcionais" style="background-color:#008CBA;color:white;padding:10px 20px;text-decoration:none;border-radius:5px;">Requisitos Funcionais</a>
+</p>
+<p>
+  <a href="./3.-Processo-de-negócio---BPMN" style="background-color:#f44336;color:white;padding:10px 20px;text-decoration:none;border-radius:5px;">Processo de Negócio - BPMN</a>
+</p>
+<p>
+  <a href="./4.-Dossier-de-organização-de-Grupo" style="background-color:#e7e7e7;color:black;padding:10px 20px;text-decoration:none;border-radius:5px;">Dossier de Organização de Grupo</a>
+</p>
